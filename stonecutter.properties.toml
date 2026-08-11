@@ -1,74 +1,67 @@
 loomx.loom_version="1.16-SNAPSHOT"
 
-mod.id = "modtemplate"
-mod.name = "Mod Template"
-mod.group = "com.example"
-mod.version = "0.1.0"
-mod.channel_tag = "-alpha.2"
-mod.description = "Example Description"
-mod.authors = ["AuthorName", "AnotherAuthorName"]
-mod.contributors = ["ContributorName", "AnotherContributorName"]
-mod.inception_year = "2025"
+
+mod.id = "lzal"
+mod.name = "Leader Zombies are Larger"
+mod.group = "com.github.pigsteel"
+mod.version = "1.0"
+mod.channel_tag = ""
+mod.description = "Makes Leader zombies larger and their sounds heavier to make them more explicitly distinct"
+mod.authors = ["pigsteel"]
+mod.contributors = []
+mod.inception_year = "2026"
 mod.license.name = "MIT"
 mod.license.url = "https://opensource.org/licenses/MIT"
 mod.license.dist = "repo"
-mod.sources_url = "https://github.com/rotgruengelb/stonecutter-mod-template"
-mod.homepage_url = "https://github.com/rotgruengelb/stonecutter-mod-template"
-mod.issues_url = "https://github.com/rotgruengelb/stonecutter-mod-template/issues"
-mod.discord_url = "https://discord.gg/aunYJB4wz9"
-mod.environment = "both"   #"client", "server", "both"
+mod.sources_url = "https://github.com/pigsteel/leader-zombies-are-larger"
+mod.homepage_url = "https://modrinth.com/project/MY5xEexX"
+mod.issues_url = "https://github.com/pigsteel/leader-zombies-are-larger/issues"
+mod.discord_url = "https://discord.gg/mpgsR5Wj4M"
+mod.environment = "server"
 [[mod.pom.developers]]
-id = "authorname"
-name = "AuthorName"
-url = "https://github.com/ghost"
-[[mod.pom.developers]]
-id = "anotherauthorname"
-name = "AnotherAuthorName"
-url = "https://github.com/ghost"
+id = "pigsteel"
+name = "pigsteel"
+url = "https://github.com/pigsteel"
 
 [fabric]
-deps.fabric-loader = "0.19.2"
-
-[fabric."1.19.2"]
-deps.minecraft = "1.19.2"
-deps.fabric-api = "0.77.0+1.19.2"
-deps.modmenu = "4.2.0-beta.2"
+deps.fabric-loader = "0.19.3"
 
 [fabric."1.21.1"]
 deps.minecraft = "1.21.1"
-deps.fabric-api = "0.116.7+1.21.1"
-deps.modmenu = "15.0.0"
+deps.fabric-api = "0.116.15+1.21.1"
+deps.modmenu = "11.0.4"
 
-[fabric."1.21.7"]
-deps.minecraft = "1.21.7"
-deps.fabric-api = "0.128.1+1.21.7"
-deps.modmenu = "15.0.0"
-publish.additionalVersions = ["1.21.6"]
+[fabric."1.21.11"]
+deps.minecraft = "1.21.11"
+deps.fabric-api = "0.141.6+1.21.11"
+deps.modmenu = "17.0.0"
 
 [fabric."26.1.2"]
 deps.minecraft = "26.1.2"
-deps.fabric-api = "0.146.1+26.1.2"
-deps.modmenu = "18.0.0-alpha.8"
+deps.fabric-api = "0.155.2+26.1.2"
+deps.modmenu = "18.0.0"
 publish.additionalVersions = ["26.1.1", "26.1"]
 
-[forge]
-
-[forge."1.19.2"]
-deps.minecraft = "1.19.2"
-deps.forge = "43.5.2"
+[fabric."26.2"]
+deps.minecraft = "26.2"
+deps.fabric-api = "0.155.2+26.2"
+deps.modmenu = "20.0.1"
 
 [neoforge]
 
 [neoforge."1.21.1"]
 deps.minecraft = "1.21.1"
-deps.neoforge = "21.1.213"
+deps.neoforge = "21.1.248"
 
-[neoforge."1.21.7"]
-deps.minecraft = "1.21.7"
-deps.neoforge = "21.7.1-beta"
-publish.additionalVersions = ["1.21.6"]
+[neoforge."1.21.11"]
+deps.minecraft = "1.21.11"
+deps.neoforge = "21.11.45"
 
 [neoforge."26.1.2"]
 deps.minecraft = "26.1.2"
-deps.neoforge = "26.1.2.29-beta"
+deps.neoforge = "26.1.2.94"
 publish.additionalVersions = ["26.1.1", "26.1"]
+
+[neoforge."26.2"]
+deps.minecraft = "26.2"
+deps.neoforge = "26.2.0.59"
