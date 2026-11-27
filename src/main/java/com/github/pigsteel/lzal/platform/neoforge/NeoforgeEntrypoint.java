@@ -2,7 +2,7 @@ package com.github.pigsteel.lzal.platform.neoforge;
 
 //? neoforge {
 
-import com.github.pigsteel.lzal.LeaderDataAttachment;
+/*import com.github.pigsteel.lzal.LeaderDataAttachment;
 import com.github.pigsteel.lzal.LeaderZombiesAreLarger;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -15,4 +15,4 @@ public class NeoforgeEntrypoint {
 		LeaderZombiesAreLarger.onInitialize();
 	}
 }
-//?}
+*///?}

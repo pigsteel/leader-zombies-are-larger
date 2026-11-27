@@ -14,6 +14,9 @@ stonecutter {
 	replacements.string(current.parsed >= "26.1.2") {
 		replace("FabricDataOutput", "FabricPackOutput")
 	}
+	replacements.string(current.parsed > "1.21.1") {
+		replace("net.minecraft.world.entity.monster.Zombie", "net.minecraft.world.entity.monster.zombie.Zombie")
+	}
 }
 
 platform {
@@ -34,7 +37,7 @@ platform {
 }
 
 loom {
-	accessWidenerPath = rootProject.file("src/main/resources/aw/${sc.current.version}.accesswidener")
+	accessWidenerPath = rootProject.file("src/main/resources/aw/${sc.current.version}.classtweaker")
 	runs.named("client") {
 		client()
 		ideConfigGenerated(true)

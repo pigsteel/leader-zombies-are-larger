@@ -2,7 +2,7 @@ package com.github.pigsteel.lzal.platform.fabric;
 
 //? fabric {
 
-/*import com.github.pigsteel.lzal.platform.Platform;
+import com.github.pigsteel.lzal.platform.Platform;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class FabricPlatform implements Platform {
@@ -27,4 +27,4 @@ public class FabricPlatform implements Platform {
 		return FabricLoader.getInstance().isDevelopmentEnvironment();
 	}
 }
-*///?}
+//?}

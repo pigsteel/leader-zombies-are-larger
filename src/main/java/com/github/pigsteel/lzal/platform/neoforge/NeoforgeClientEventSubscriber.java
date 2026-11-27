@@ -2,7 +2,7 @@ package com.github.pigsteel.lzal.platform.neoforge;
 
 //? neoforge {
 
-import com.github.pigsteel.lzal.LeaderZombiesAreLarger;
+/*import com.github.pigsteel.lzal.LeaderZombiesAreLarger;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -15,4 +15,4 @@ public class NeoforgeClientEventSubscriber {
 		LeaderZombiesAreLarger.onInitializeClient();
 	}
 }
-//?}
+*///?}

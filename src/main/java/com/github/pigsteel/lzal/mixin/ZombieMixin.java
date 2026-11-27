@@ -5,17 +5,13 @@ import dev.kikugie.fletching_table.annotation.MixinEnvironment;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityDimensions;
 //? >1.21.11 {
-/*import net.minecraft.world.entity.EntitySpawnReason;
-*///?}
+//import net.minecraft.world.entity.EntitySpawnReason;
+//?}
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.monster.Monster;
-//? >1.21.1 {
-/*import net.minecraft.world.entity.monster.zombie.Zombie;
-*///?} <= 1.21.1 {
 import net.minecraft.world.entity.monster.Zombie;
-//?}
 import net.minecraft.world.level.Level;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
@@ -43,16 +39,16 @@ public abstract class ZombieMixin extends Monster {
 			at = @At(
 					value = "INVOKE",
 					//? >1.21.1 {
-					/*target = "Lnet/minecraft/world/entity/monster/zombie/Zombie;setCanBreakDoors(Z)V",
-					*///?} <= 1.21.1 {
+					//target = "Lnet/minecraft/world/entity/monster/zombie/Zombie;setCanBreakDoors(Z)V",
+					//?} <= 1.21.1 {
 					target = "Lnet/minecraft/world/entity/monster/Zombie;setCanBreakDoors(Z)V",
 					//?}
 					shift = At.Shift.AFTER
 			)
 	)
 	//? >1.21.11 {
-	/*private void lzal$addLeaderAttribute(float difficultyModifier, EntitySpawnReason spawnReason, CallbackInfo ci) {
-	*///?} <= 1.21.11 {
+	//private void lzal$addLeaderAttribute(float difficultyModifier, EntitySpawnReason spawnReason, CallbackInfo ci) {
+	//?} <= 1.21.11 {
 	private void lzal$addLeaderAttribute(float difficultyModifier, CallbackInfo ci) {
 	//?}
 		this.getAttribute(Attributes.SCALE).addOrReplacePermanentModifier(
